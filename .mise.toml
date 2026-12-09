@@ -7,7 +7,7 @@ sqlc = "1.31.1"
 "go:golang.org/x/vuln/cmd/govulncheck" = "1.8.0"
 pre-commit = "4.6.2"
 actionlint = "1.7.12"
-hadolint = "2.15.1"
+hadolint = "2.16.1"
 
 [settings]
 idiomatic_version_file_enable_tools = ["go"]
